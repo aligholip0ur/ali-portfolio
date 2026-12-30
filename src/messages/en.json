@@ -4,92 +4,153 @@
   "projects": "Projects",
   "skills": "Skills",
   "contact": "Contact",
-  "aboutme": "About Me!",
+  "aboutme": "About Me",
   "download": "Download Resume",
-  "abouttext": "I’m a Front-End developer with around three years of successful experience in designing and building attractive and user-friendly interfaces. During this time, I’ve worked on various projects, always aiming to create websites that are both responsive and deliver an exceptional user experience.",
-  "abouttext2": "Currently, I’m continuing my learning journey and working on different projects with React and Next.js to create more engaging, optimized, and seamless user experiences. I’m looking for new opportunities to enhance my skills and provide creative solutions.",
+
+  "abouttext": "I am a Front-End Developer with approximately 4 years of experience building modern, responsive, and scalable user interfaces. Throughout my career, I have worked with technologies such as React, Next.js, and TypeScript, contributing to the development of enterprise-level software applications and digital products. My professional experience includes projects for Iran Health Insurance Organization, Bank Sepah, and the Plan and Budget Organization of Iran.",
+
+  "abouttext2": "Alongside my technical responsibilities, I have approximately one year of experience in Product Management, contributing to requirements analysis, product development planning, task tracking, cross-functional team coordination, and monitoring development progress. Some of the key projects I have contributed to in both Front-End Development and Product Management include Zoom Assist, an AI-powered discrepancy detection platform, and a Public-Private Partnership (PPP) management system. I am passionate about combining technical expertise with a product-oriented mindset to build impactful and user-focused software solutions.",
+
+  "frontendExperience": "Front-End Development",
+  "frontendExperienceYears": "Approximately 4 years of experience",
+  "productExperience": "Product Management",
+  "productExperienceYears": "Approximately 1 year of experience",
+
   "workexperience": "Work Experience",
-  "worktitle1": "Junior Front-End Developer at AtiNegar",
-  "workyear1": "2024-2025",
-  "workdecriotion1": "Worked on developing the admin panel and implementing the logging system.",
-  "toolsused": "Tools Used:",
-  "viewsprocect": "View Project",
-  "worktiltle2": "Front End Developer in AvihangCo",
-  "workyear2": "2025-until now",
+  "responsibilities": "Responsibilities",
+  "clients": "Organizations & Projects",
+  "toolsused": "Tools & Technologies:",
+
+  "worktitle1": "Front-End Developer | AtiNegar",
+  "workyear1": "2024 - 2025",
+
+  "worktiltle2": "Front-End Developer & Product Management Contributor | Avihang",
+  "workyear2": "2025 - Present",
+
+  "experiences": [
+    {
+      "title": "Front-End Developer | AtiNegar",
+      "period": "2024 - 2025",
+      "category": "Front-End Development",
+      "description": "Contributed to the development of an administration panel and implementation of software features and logging functionality.",
+      "responsibilities": [
+        "Developed and improved the administration panel interface",
+        "Implemented required application features",
+        "Contributed to the development of logging and monitoring functionality"
+      ],
+      "technologies": ["JavaScript", "ASP.NET MVC", "Bootstrap"],
+      "clients": []
+    },
+    {
+      "title": "Front-End Developer & Product Management Contributor | Avihang",
+      "period": "2025 - Present",
+      "category": "Front-End Development & Product Management",
+      "description": "Contributing to the development of enterprise application interfaces while taking part in product management activities, including requirements analysis, planning, development tracking, and monitoring software delivery processes.",
+      "responsibilities": [
+        "Developing and maintaining enterprise application interfaces using React and TypeScript",
+        "Contributing to requirements analysis and translating business needs into software features",
+        "Planning and tracking product development activities and coordinating with team members",
+        "Monitoring development, testing, issue resolution, and product deployment",
+        "Contributing to project control, progress monitoring, and periodic reporting",
+        "Collaborating on products built with Micro Frontend architecture"
+      ],
+      "technologies": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Redux Toolkit",
+        "RTK Query",
+        "Tailwind CSS",
+        "Module Federation",
+        "Git"
+      ],
+      "clients": [
+        "Iran Health Insurance Organization",
+        "Bank Sepah",
+        "Plan and Budget Organization of Iran"
+      ]
+    }
+  ],
+
+  "frontend": "Front-End Development",
+  "backend": "Back-End Development",
+  "uiux": "UI/UX Design",
+  "windowspp": "Windows Application Development",
+
+  "productmanagement": "Product Management",
+  "productmanagementSkills": "Requirements Analysis, Product Planning, Task Management and Prioritization, Development Tracking, Technical Team Coordination, Project Control, Testing and Deployment Planning, Documentation, and Reporting",
 
   "projectData": [
     {
+      "title": "Zoom Assist | AI-Powered Discrepancy Detection",
+      "description": "An AI-powered platform focused on identifying and detecting discrepancies. Contributed to Front-End Development and Product Management, including requirements tracking and development coordination.",
+      "image": "/pics/Screenshot 2026-12-30 195209.png",
+      "link": ""
+    },
+    {
+      "title": "Public-Private Partnership Management System",
+      "description": "An enterprise platform focused on managing Public-Private Partnership processes. Contributed to Front-End Development and Product Management, including requirements tracking, planning, and development progress monitoring.",
+      "image": "/pics/Screenshot 2026-12-30 195326.png",
+      "link": ""
+    },
+    {
       "title": "Todo List",
-      "description": "A Todo List created with React and Tailwind CSS",
+      "description": "A task management application built with React and Tailwind CSS.",
       "image": "/pics/Screenshot 2025-07-14 151715.png",
       "link": "https://advanced-to-do-list-react-mu.vercel.app/"
     },
     {
       "title": "Music Player",
-      "description": "A Music Player built with JavaScript, HTML, and CSS",
+      "description": "A music player built with JavaScript, HTML, and CSS.",
       "image": "/pics/Screenshot 2025-07-14 152438.png",
       "link": "https://music-player-zeta-two.vercel.app/"
     },
     {
-      "title": "Admin Panel & User Management",
-      "description": "An Admin Panel built with Next.js and Supabase Database\nEmail: ali1383gho@gmail.com\nPassword: 123456",
+      "title": "User Management Dashboard",
+      "description": "An administration and user management dashboard built with Next.js and Supabase.",
       "image": "/pics/Screenshot 2025-07-14 153733.png",
       "link": "https://user-management-dashboard-lilac.vercel.app/"
     },
     {
-      "title": "Sign In & Location Saver",
-      "description": "A Sign In app with map and location saving features",
+      "title": "Location-Based Sign In",
+      "description": "A sign-in application featuring map integration and location saving functionality.",
       "image": "/pics/Screenshot 2025-07-14 162301.png",
       "link": "https://sign-in-location-saver-achare-api.vercel.app/"
     },
     {
-      "title": "Wish List & Kanban Chart",
-      "description": "A Wish List where you can drag & drop items according to your needs",
-      "image": "/pics/Screenshot 2025-07-15 140707.png",
-      "link": "https://wish-lisitwith-kanban-chart.vercel.app/"
-    },
-    {
-      "title": "Weather App",
-      "description": "A Weather App where you can enter the name of a country or city and get weather information",
-      "image": "/pics/Screenshot 2025-07-14 162811.png",
-      "link": "https://weather-app-api-phi.vercel.app/"
-    },
-    {
       "title": "Todo List with Zustand",
-      "description": "A feature-rich Todo List developed with Zustand",
+      "description": "An advanced task management application using Zustand for state management.",
       "image": "/pics/Screenshot 2025-08-11 181624.png",
       "link": "https://todo-list-with-zustand-mu.vercel.app/"
     }
   ],
-  "frontend": "Front-End Development",
-  "backend": "Back-End Development",
-  "uiux": "UI/UX Design",
-  "windowspp": "Windows App Development",
-  "details": "details",
+
+  "viewsprocect": "View Project",
   "viewmoreprojects": "More Projects",
-  "contactme!": "Contact Me!",
+
+  "contactme!": "Contact Me",
   "contactMessage": [
-    "Have a question, suggestion, or just want to send a warm hello? :)",
-    "Fill out the form below and I’ll get back to you as soon as possible.",
+    "Have a question, a collaboration idea, or something you'd like to discuss?",
+    "Fill out the form below and I'll get back to you as soon as possible.",
     "",
-    "Whether you have a project idea, a collaboration proposal, or simply want to write whatever’s on your mind, I’ll be happy to read it.",
-    "Your message matters — I’m looking forward to chatting with you!"
+    "I'm always open to collaborating on software projects and building new digital products.",
+    "Looking forward to hearing from you!"
   ],
+
   "yourname": "Your Name",
   "username": "Name",
   "email": "Email",
   "youremail": "Your Email",
   "yournote": "Your Message",
   "note": "Message",
-  "send": "Send",
-  "sending":"sending...",
-  "nameRequired":"NameRequired",
-  "invalidEmail":"InvalidEmail",
-  "emailRequired":"EmailRequired",
-  "messageRequired":"MessageRequired",
-  "skillsbreak":"Skills breakdown",
-  "skillsdetails":"List of sub-skills:",
-  "Close":"Close"
-
-  
+  "details": "Details",
+  "send": "Send Message",
+  "sending": "Sending...",
+  "nameRequired": "Name is required",
+  "invalidEmail": "Invalid email address",
+  "emailRequired": "Email is required",
+  "messageRequired": "Message is required",
+  "skillsbreak": "Skills Breakdown",
+  "skillsdetails": "List of technical skills:",
+  "Close": "Close"
 }
